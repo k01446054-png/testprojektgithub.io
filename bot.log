@@ -1,0 +1,43 @@
+2026-03-16 01:58:24,204 - __main__ - INFO - Database initialized successfully
+2026-03-16 01:58:25,445 - __main__ - INFO - Starting bot...
+2026-03-16 01:58:25,681 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getMe "HTTP/1.1 200 OK"
+2026-03-16 01:58:25,683 - telegram.ext.Application - INFO - Application started
+2026-03-16 01:58:25,727 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-16 01:58:25,728 - __main__ - INFO - Bot started successfully
+2026-03-16 01:58:27,303 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getUpdates "HTTP/1.1 200 OK"
+2026-03-16 01:58:27,444 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/sendMessage "HTTP/1.1 200 OK"
+2026-03-16 01:58:30,775 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getUpdates "HTTP/1.1 200 OK"
+2026-03-16 01:58:30,834 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-16 01:58:30,939 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/editMessageText "HTTP/1.1 200 OK"
+2026-03-16 01:58:44,013 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getUpdates "HTTP/1.1 200 OK"
+2026-03-16 01:58:44,042 - __main__ - ERROR - Database error: no such column: last_active
+2026-03-16 01:58:44,043 - __main__ - ERROR - Query execution error: no such column: last_active
+2026-03-16 01:58:44,045 - __main__ - ERROR - Update Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Zxwkrax', id=8560874189, type=<ChatType.PRIVATE>, username='userkreh'), date=datetime.datetime(2026, 3, 16, 0, 58, 41, tzinfo=datetime.timezone.utc), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='Zxwkrax', id=8560874189, is_bot=False, language_code='ru', username='userkreh'), group_chat_created=False, message_id=215, supergroup_chat_created=False, text='/start'), update_id=459130144) caused error no such column: last_active
+2026-03-16 01:58:44,314 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/sendMessage "HTTP/1.1 200 OK"
+2026-03-16 01:58:53,785 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getUpdates "HTTP/1.1 200 OK"
+2026-03-16 01:58:53,812 - __main__ - ERROR - Database error: no such column: last_active
+2026-03-16 01:58:53,812 - __main__ - ERROR - Query execution error: no such column: last_active
+2026-03-16 01:58:53,813 - __main__ - ERROR - Update Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Zxwkrax', id=8560874189, type=<ChatType.PRIVATE>, username='userkreh'), date=datetime.datetime(2026, 3, 16, 0, 58, 51, tzinfo=datetime.timezone.utc), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='Zxwkrax', id=8560874189, is_bot=False, language_code='ru', username='userkreh'), group_chat_created=False, message_id=217, supergroup_chat_created=False, text='/start'), update_id=459130145) caused error no such column: last_active
+2026-03-16 01:58:54,043 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/sendMessage "HTTP/1.1 200 OK"
+2026-03-16 01:59:02,746 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getUpdates "HTTP/1.1 200 OK"
+2026-03-16 01:59:02,954 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-16 01:59:02,970 - __main__ - WARNING - Photo not found: c:\Users\Elisium\Desktop\Trust Zipper\photos\photo_2026-03-14_03-23-20.jpg
+2026-03-16 01:59:03,077 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/sendMessage "HTTP/1.1 200 OK"
+2026-03-16 01:59:03,139 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/deleteMessage "HTTP/1.1 200 OK"
+2026-03-16 01:59:14,249 - __main__ - INFO - Database initialized successfully
+2026-03-16 01:59:15,353 - __main__ - INFO - Starting bot...
+2026-03-16 01:59:15,803 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getMe "HTTP/1.1 200 OK"
+2026-03-16 01:59:15,804 - telegram.ext.Application - INFO - Application started
+2026-03-16 01:59:16,058 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-16 01:59:16,059 - __main__ - INFO - Bot started successfully
+2026-03-16 01:59:20,225 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getUpdates "HTTP/1.1 200 OK"
+2026-03-16 01:59:20,258 - __main__ - ERROR - Database error: no such column: last_active
+2026-03-16 01:59:20,259 - __main__ - ERROR - Query execution error: no such column: last_active
+2026-03-16 01:59:20,261 - __main__ - ERROR - Update Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Zxwkrax', id=8560874189, type=<ChatType.PRIVATE>, username='userkreh'), date=datetime.datetime(2026, 3, 16, 0, 59, 18, tzinfo=datetime.timezone.utc), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='Zxwkrax', id=8560874189, is_bot=False, language_code='ru', username='userkreh'), group_chat_created=False, message_id=220, supergroup_chat_created=False, text='/start'), update_id=459130147) caused error no such column: last_active
+2026-03-16 01:59:20,350 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/sendMessage "HTTP/1.1 200 OK"
+2026-03-16 02:09:38,543 - __main__ - INFO - Database initialized successfully
+2026-03-16 02:09:39,667 - __main__ - INFO - Starting bot...
+2026-03-16 02:09:40,265 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/getMe "HTTP/1.1 200 OK"
+2026-03-16 02:09:40,267 - telegram.ext.Application - INFO - Application started
+2026-03-16 02:09:40,460 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8669462988:AAFPjzJpHLYi-bBcQD9Z1j8utdj1RUP4nRo/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-16 02:09:40,462 - __main__ - INFO - Bot started successfully
